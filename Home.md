@@ -1,6 +1,6 @@
 # pyxy
 
-## Checklist
+## Raw Markup implementation checklist
 
 * [ ] Implementation
   * [x] Initial Proof-of-Concept
