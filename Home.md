@@ -18,10 +18,8 @@ The current plan is to give pyxy code the same treatment as Cython. That is to s
     * ~~Need update for [christoffer/pycharm-pyxl](https://github.com/christoffer/pycharm-pyxl)~~
   * [ ] VSCode
     * See https://github.com/ktnrg45/vs-code-cython for an example of extending pyright
-* [ ] ~~Type checker / linter support~~
-  * Not needed, at least initially, since we'll have a compilation step. Would be good to have a way to automatically correlate errors back to the original source, though!
-  * [ ] ~~mypy plugin~~
-  * [ ] ~~pyright fork... (?)~~
+* [ ] Type checker / linter support
+  * [ ] Correlation for errors in "compiled" `.py` files back to `.pyxy` files.
 * [ ] Project hygiene
   * [ ] Support more Python versions
   * [ ] Automated test workflows
