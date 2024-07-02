@@ -24,3 +24,7 @@ The current plan is to give pyxy code the same treatment as Cython. That is to s
   * [ ] Support more Python versions
   * [ ] Automated test workflows
   * [ ] Documentation
+
+### Overview
+
+[[images/pyxy-plan.png]]
