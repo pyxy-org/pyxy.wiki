@@ -2,7 +2,7 @@
 
 ## Raw Markup
 
-The current plan is to give pyxy code the same treatment as Cython - it's a superset of Python, but it's treated as a different language. All files that should be transformed (as is done with `# coding: pyxy`) should end in `.pyxy`. This would cause problems for importing files normally, so we work around that using something like [pyximport](https://github.com/cython/cython/tree/master/pyximport).
+The current plan is to give pyxy code the same treatment as Cython. That is to say, `pyxy` is a superset of Python, but it's treated as a different language. All files that should be transformed (as is done with `# coding: pyxy`) should end in `.pyxy`. This would cause problems for importing files normally, so we'll work around that using something like [pyximport](https://github.com/cython/cython/tree/master/pyximport).
 
 ## Raw Markup implementation checklist
 
